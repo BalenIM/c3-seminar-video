@@ -1,0 +1,132 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@600;800;900&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body,#root{width:1920px;height:1080px;overflow:hidden;background:#F4F0E8;font-family:Inter,"Segoe UI",sans-serif;color:#16161A}
+.bg{position:absolute;inset:0;background-image:radial-gradient(#16161A1c 2.4px,transparent 2.4px);background-size:52px 52px}
+#prog{position:absolute;left:0;bottom:0;height:12px;width:100%;background:#E8202A;transform-origin:left center;z-index:9}
+.beat{position:absolute;inset:0}
+.chip{position:absolute;top:36px;left:48px;font:700 30px "Space Mono",monospace;letter-spacing:4px;text-transform:uppercase;border:4px solid #16161A;border-radius:40px;padding:6px 26px;background:#fff;opacity:0}
+.el{position:absolute;transform:translate(-50%,-50%);opacity:0}
+.box{background:#fff;border:6px solid #16161A;border-radius:22px;box-shadow:10px 10px 0 #16161A;padding:20px 34px;font:900 54px Inter;white-space:nowrap}
+.box.red{background:#E8202A;color:#fff} .box.yel{background:#F2C14E} .box.dark{background:#16161A;color:#fff} .box.sm{font-size:38px;padding:14px 24px;box-shadow:7px 7px 0 #16161A}
+.big{font:400 150px "Archivo Black",sans-serif;letter-spacing:-2px;white-space:nowrap} .big.red{color:#E8202A} .big.sm{font-size:96px}
+.dia{width:380px;height:380px} .dia::before{content:'';position:absolute;inset:40px;background:#F2C14E;border:6px solid #16161A;transform:rotate(45deg)}
+.dia div{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font:900 44px Inter;padding:70px;line-height:1.05}
+.arrow{font-size:110px;font-weight:900}
+.pill{width:120px;height:120px;border-radius:50%;background:#fff;border:6px solid #16161A;box-shadow:6px 6px 0 #16161A}
+.pill::after{content:'';position:absolute;left:50%;top:12px;bottom:12px;border-left:5px solid #16161A}
+.xm{font:900 200px Inter;color:#E8202A} .tk{font:900 200px Inter;color:#1C9A5B}
+.cap{position:absolute;left:120px;right:120px;bottom:70px;text-align:center;font:800 50px Inter;line-height:1.2;opacity:0;color:#16161A88}
+.cap span.on{color:#16161A} .cap span.em{font-family:"Archivo Black";text-transform:uppercase} .cap span.em.on{color:#E8202A}
+</style></head><body><div id="root" data-composition-id="c3s" data-width="1920" data-height="1080" data-duration="35.160">
+<div class="bg"></div><div class="clip beat" id="c00" data-start="0.400" data-duration="34.160" data-track-index="1"><div class="chip">1 · The hook</div><div id="c00e0" class="el box " style="left:420px;top:300px">73 kg</div><div id="c00e1" class="el box yel" style="left:960px;top:300px">5 mg/kg/day</div><div id="c00e2" class="el box " style="left:1500px;top:300px">50 mg</div><div id="c00e3" class="el pill" style="left:1500px;top:470px"></div><div id="c00e4" class="el big red" style="left:960px;top:560px">?</div><div id="c00e5" class="el box sm" style="left:960px;top:540px">73 × 5 = 365 mg</div><div id="c00e6" class="el arrow" style="left:960px;top:650px;transform:translate(-50%,-50%) rotate(90deg)">➜</div><div id="c00e7" class="el big " style="left:960px;top:780px">7.3</div><div id="c00e8" class="el box red" style="left:960px;top:700px">LLM says:  7</div><div id="c00e9" class="el dia" style="left:1560px;top:640px"><div>Who asked why?</div></div><div class="cap" id="c00g0"><span id="c00g0w0" class="">Here</span> <span id="c00g0w1" class="">is</span> <span id="c00g0w2" class="">a</span> <span id="c00g0w3" class="">patient</span> <span id="c00g0w4" class="em">Seventy-three</span> <span id="c00g0w5" class="">kilograms</span> </div><div class="cap" id="c00g1"><span id="c00g1w0" class="">The</span> <span id="c00g1w1" class="">doctor</span> <span id="c00g1w2" class="">orders</span> <span id="c00g1w3" class="em">five</span> <span id="c00g1w4" class="">milligrams</span> <span id="c00g1w5" class="">per</span> </div><div class="cap" id="c00g2"><span id="c00g2w0" class="">kilogram</span> <span id="c00g2w1" class="">per</span> <span id="c00g2w2" class="">day</span> <span id="c00g2w3" class="">And</span> <span id="c00g2w4" class="">the</span> <span id="c00g2w5" class="em">tablets</span> </div><div class="cap" id="c00g3"><span id="c00g3w0" class="em">Fifty</span> <span id="c00g3w1" class="">milligrams</span> <span id="c00g3w2" class="">each</span> <span id="c00g3w3" class="">Now</span> <span id="c00g3w4" class="">How</span> <span id="c00g3w5" class="">many</span> </div><div class="cap" id="c00g4"><span id="c00g4w0" class="em">tablets</span> <span id="c00g4w1" class="">per</span> <span id="c00g4w2" class="">day</span> <span id="c00g4w3" class="">Don&#x27;t</span> <span id="c00g4w4" class="">look</span> <span id="c00g4w5" class="">at</span> </div><div class="cap" id="c00g5"><span id="c00g5w0" class="">me</span> <span id="c00g5w1" class="">Calculate</span> <span id="c00g5w2" class="">it</span> <span id="c00g5w3" class="em">Seventy-three</span> <span id="c00g5w4" class="">times</span> <span id="c00g5w5" class="em">five</span> </div><div class="cap" id="c00g6"><span id="c00g6w0" class="em">Three</span> <span id="c00g6w1" class="">hundred</span> <span id="c00g6w2" class="">sixty-five</span> <span id="c00g6w3" class="">milligrams</span> <span id="c00g6w4" class="">Divide</span> <span id="c00g6w5" class="">by</span> </div><div class="cap" id="c00g7"><span id="c00g7w0" class="em">fifty</span> <span id="c00g7w1" class="em">Seven</span> <span id="c00g7w2" class="em">point</span> <span id="c00g7w3" class="em">three</span> <span id="c00g7w4" class="em">tablets</span> <span id="c00g7w5" class="">Good</span> </div><div class="cap" id="c00g8"><span id="c00g8w0" class="">Now</span> <span id="c00g8w1" class="">watch</span> <span id="c00g8w2" class="">what</span> <span id="c00g8w3" class="">the</span> <span id="c00g8w4" class="">machine</span> <span id="c00g8w5" class="">said</span> </div><div class="cap" id="c00g9"><span id="c00g9w0" class="em">Seven</span> <span id="c00g9w1" class="">Just</span> <span id="c00g9w2" class="em">seven</span> <span id="c00g9w3" class="">It</span> <span id="c00g9w4" class="">rounded</span> <span id="c00g9w5" class="">down</span> </div><div class="cap" id="c00g10"><span id="c00g10w0" class="em">silently</span> <span id="c00g10w1" class="">and</span> <span id="c00g10w2" class="">it</span> <span id="c00g10w3" class="">never</span> <span id="c00g10w4" class="">asked</span> <span id="c00g10w5" class="">a</span> </div><div class="cap" id="c00g11"><span id="c00g11w0" class="">single</span> <span id="c00g11w1" class="">question</span> </div></div><audio id="a0" src="audio/s0000.mp3" data-start="0.700" data-duration="33.360" data-track-index="2"></audio><div id="prog"></div>
+<script>const tl=gsap.timeline({paused:true});
+tl.fromTo('#c00e0',{opacity:0,y:-120},{opacity:1,y:0,duration:.6,ease:'bounce.out'},2.002);
+tl.fromTo('#c00e1',{opacity:0,y:-120},{opacity:1,y:0,duration:.6,ease:'bounce.out'},5.270);
+tl.fromTo('#c00e2',{opacity:0,y:-120},{opacity:1,y:0,duration:.6,ease:'bounce.out'},9.762);
+tl.fromTo('#c00e3',{opacity:0,scale:.3},{opacity:1,scale:1,duration:.55,ease:'back.out(2)'},10.062);
+tl.fromTo('#c00e4',{opacity:0,scale:2.4},{opacity:1,scale:1,duration:.35,ease:'power4.in'},12.341);
+tl.to('#c00e4',{opacity:0,scale:.8,duration:.35},14.932);
+tl.fromTo('#c00e5',{opacity:0,scale:.3},{opacity:1,scale:1,duration:.55,ease:'back.out(2)'},16.221);
+tl.fromTo('#c00e6',{opacity:0,scale:.3},{opacity:1,scale:1,duration:.55,ease:'back.out(2)'},21.169);
+tl.fromTo('#c00e7',{opacity:0,scale:2.4},{opacity:1,scale:1,duration:.35,ease:'power4.in'},22.614);
+tl.to('#c00e7',{opacity:0,scale:.8,duration:.35},25.609);
+tl.fromTo('#c00e8',{opacity:0,scale:2.4},{opacity:1,scale:1,duration:.35,ease:'power4.in'},0.900);
+tl.to('#c00e8',{scale:1.15,duration:.25,yoyo:true,repeat:3},30.791);
+tl.fromTo('#c00e9',{opacity:0,scale:.3},{opacity:1,scale:1,duration:.55,ease:'back.out(2)'},31.976);
+tl.set('#c00g0',{opacity:1},0.817);
+tl.set('#c00g0',{opacity:0},4.450);
+tl.set('#c00g0w0',{className:'on'},0.817);
+tl.set('#c00g0w1',{className:'on'},0.960);
+tl.set('#c00g0w2',{className:'on'},1.052);
+tl.set('#c00g0w3',{className:'on'},1.104);
+tl.set('#c00g0w4',{className:'em on'},2.002);
+tl.set('#c00g0w5',{className:'on'},3.135);
+tl.set('#c00g1',{opacity:1},4.450);
+tl.set('#c00g1',{opacity:0},6.533);
+tl.set('#c00g1w0',{className:'on'},4.450);
+tl.set('#c00g1w1',{className:'on'},4.515);
+tl.set('#c00g1w2',{className:'on'},4.932);
+tl.set('#c00g1w3',{className:'em on'},5.270);
+tl.set('#c00g1w4',{className:'on'},5.700);
+tl.set('#c00g1w5',{className:'on'},6.325);
+tl.set('#c00g2',{opacity:1},6.533);
+tl.set('#c00g2',{opacity:0},9.762);
+tl.set('#c00g2w0',{className:'on'},6.533);
+tl.set('#c00g2w1',{className:'on'},7.510);
+tl.set('#c00g2w2',{className:'on'},7.666);
+tl.set('#c00g2w3',{className:'on'},8.421);
+tl.set('#c00g2w4',{className:'on'},8.473);
+tl.set('#c00g2w5',{className:'em on'},8.526);
+tl.set('#c00g3',{opacity:1},9.762);
+tl.set('#c00g3',{opacity:0},12.627);
+tl.set('#c00g3w0',{className:'em on'},9.762);
+tl.set('#c00g3w1',{className:'on'},9.997);
+tl.set('#c00g3w2',{className:'on'},10.726);
+tl.set('#c00g3w3',{className:'on'},11.637);
+tl.set('#c00g3w4',{className:'on'},12.341);
+tl.set('#c00g3w5',{className:'on'},12.432);
+tl.set('#c00g4',{opacity:1},12.627);
+tl.set('#c00g4',{opacity:0},14.268);
+tl.set('#c00g4w0',{className:'em on'},12.627);
+tl.set('#c00g4w1',{className:'on'},13.031);
+tl.set('#c00g4w2',{className:'on'},13.174);
+tl.set('#c00g4w3',{className:'on'},13.916);
+tl.set('#c00g4w4',{className:'on'},14.033);
+tl.set('#c00g4w5',{className:'on'},14.164);
+tl.set('#c00g5',{opacity:1},14.268);
+tl.set('#c00g5',{opacity:0},18.539);
+tl.set('#c00g5w0',{className:'on'},14.268);
+tl.set('#c00g5w1',{className:'on'},14.932);
+tl.set('#c00g5w2',{className:'on'},15.414);
+tl.set('#c00g5w3',{className:'em on'},16.221);
+tl.set('#c00g5w4',{className:'on'},17.002);
+tl.set('#c00g5w5',{className:'em on'},17.497);
+tl.set('#c00g6',{opacity:1},18.539);
+tl.set('#c00g6',{opacity:0},21.651);
+tl.set('#c00g6w0',{className:'em on'},18.539);
+tl.set('#c00g6w1',{className:'on'},18.721);
+tl.set('#c00g6w2',{className:'on'},18.942);
+tl.set('#c00g6w3',{className:'on'},19.906);
+tl.set('#c00g6w4',{className:'on'},21.169);
+tl.set('#c00g6w5',{className:'on'},21.481);
+tl.set('#c00g7',{opacity:1},21.651);
+tl.set('#c00g7',{opacity:0},25.609);
+tl.set('#c00g7w0',{className:'em on'},21.651);
+tl.set('#c00g7w1',{className:'em on'},22.614);
+tl.set('#c00g7w2',{className:'em on'},22.927);
+tl.set('#c00g7w3',{className:'em on'},23.382);
+tl.set('#c00g7w4',{className:'em on'},23.786);
+tl.set('#c00g7w5',{className:'on'},24.945);
+tl.set('#c00g8',{opacity:1},25.609);
+tl.set('#c00g8',{opacity:0},27.367);
+tl.set('#c00g8w0',{className:'on'},25.609);
+tl.set('#c00g8w1',{className:'on'},25.778);
+tl.set('#c00g8w2',{className:'on'},26.065);
+tl.set('#c00g8w3',{className:'on'},26.156);
+tl.set('#c00g8w4',{className:'on'},26.195);
+tl.set('#c00g8w5',{className:'on'},26.598);
+tl.set('#c00g9',{opacity:1},27.367);
+tl.set('#c00g9',{opacity:0},30.791);
+tl.set('#c00g9w0',{className:'em on'},27.367);
+tl.set('#c00g9w1',{className:'on'},28.239);
+tl.set('#c00g9w2',{className:'em on'},28.460);
+tl.set('#c00g9w3',{className:'on'},29.346);
+tl.set('#c00g9w4',{className:'on'},29.502);
+tl.set('#c00g9w5',{className:'on'},29.906);
+tl.set('#c00g10',{opacity:1},30.791);
+tl.set('#c00g10',{opacity:0},32.783);
+tl.set('#c00g10w0',{className:'em on'},30.791);
+tl.set('#c00g10w1',{className:'on'},31.768);
+tl.set('#c00g10w2',{className:'on'},31.872);
+tl.set('#c00g10w3',{className:'on'},31.976);
+tl.set('#c00g10w4',{className:'on'},32.393);
+tl.set('#c00g10w5',{className:'on'},32.744);
+tl.set('#c00g11',{opacity:1},32.783);
+tl.set('#c00g11',{opacity:0},34.360);
+tl.set('#c00g11w0',{className:'on'},32.783);
+tl.set('#c00g11w1',{className:'on'},33.122);
+tl.fromTo('#c00 .chip',{opacity:0,x:-60},{opacity:1,x:0,duration:.45,ease:'back.out(1.7)'},0.400);
+tl.fromTo('#prog',{scaleX:0},{scaleX:1,duration:35.160,ease:'none'},0);
+window.__timelines=window.__timelines||{};window.__timelines["c3s"]=tl;</script></body></html>
